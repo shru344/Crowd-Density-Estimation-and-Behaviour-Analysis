@@ -1,0 +1,48 @@
+# Python Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
+.env.*
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Model Weights
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Dataset and Video Files
+datasets/
+dataset/
+videos/
+*.mp4
+*.avi
+*.mov
+
+# Generated Outputs
+output/
+outputs/
+runs/
+results/
+logs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Temporary Files
+*.tmp
+*.log
+
+# Operating System
+.DS_Store
+Thumbs.db
